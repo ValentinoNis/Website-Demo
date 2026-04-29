@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pokeverse Cards | Afrekenen</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Pokeverse Cards home">
+        <span class="brand-mark">P</span>
+        <span class="brand-copy">
+          <span class="pokemon-logo">Pokeverse</span>
+          <span>Trading Card Winkel</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Hoofdnavigatie">
+        <a href="index.html#products">Producten</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+
+      <a class="cart-button" href="checkout.html" aria-label="Open winkelwagen">
+        Winkelwagen <span class="cart-count">0</span>
+      </a>
+    </header>
+
+    <main>
+      <section class="checkout-page reveal">
+        <div class="checkout-copy">
+          <p class="eyebrow">Afrekenen</p>
+          <h1>Rond je aanvraag af.</h1>
+          <p>
+            Dit is een demo-afrekenpagina voor een lokale Pokemon webshop. Er wordt
+            nog geen echte betaling verwerkt.
+          </p>
+        </div>
+
+        <aside class="checkout-summary">
+          <p class="eyebrow">Overzicht</p>
+          <div class="summary-row">
+            <span>Producten in winkelwagen</span>
+            <strong class="checkout-count">1 item</strong>
+          </div>
+          <div class="summary-row">
+            <span>Geschat totaal</span>
+            <strong class="checkout-total">$39.99</strong>
+          </div>
+          <p>
+            Het uiteindelijke bedrag kan per gekozen product verschillen. Deze
+            pagina laat vooral zien hoe de afrekenpagina eruit kan zien.
+          </p>
+        </aside>
+
+        <form class="checkout-form">
+          <label>
+            Naam
+            <input type="text" name="name" placeholder="Je naam" />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@example.com" />
+          </label>
+          <label>
+            Afhaal- of verzendvoorkeur
+            <select name="delivery">
+              <option>Afhalen in de winkel</option>
+              <option>Verzenden</option>
+              <option>Neem eerst contact met mij op</option>
+            </select>
+          </label>
+          <label>
+            Opmerking
+            <textarea name="note" rows="4" placeholder="Bijvoorbeeld welke set of variant je wilt."></textarea>
+          </label>
+          <button type="submit">Aanvraag afronden</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Pokeverse Cards is een demo-webshopconcept. Pokemon is een handelsmerk van de respectieve eigenaar; deze demo is niet verbonden aan of goedgekeurd door The Pokemon Company.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
